@@ -1,0 +1,143 @@
+Here is your **FULL competitor list (clean + organized + with website links)** for your NutriHive concept 👇
+(I grouped them so you can clearly study each type of competitor)
+
+---
+
+# 🧠 1. Direct Competitors (Nutrition + Coaching Apps)
+
+* HealthifyMe
+  👉 [https://www.healthifyme.com](https://www.healthifyme.com)
+
+* Noom
+  👉 [https://www.noom.com](https://www.noom.com)
+
+* MyFitnessPal
+  👉 [https://www.myfitnesspal.com](https://www.myfitnesspal.com)
+
+* FITTR
+  👉 [https://www.fittr.com](https://www.fittr.com)
+
+* GOQii
+  👉 [https://www.goqii.com](https://www.goqii.com)
+
+* FitCircle
+  👉 [https://www.fitcircle.in](https://www.fitcircle.in)
+
+* OnPoint Nutrition
+  👉 [https://www.onpoint-nutrition.com](https://www.onpoint-nutrition.com)
+
+📌 These apps offer coaching + diet plans + tracking (very close to your core idea) ([Growjo][1])
+
+---
+
+# 📊 2. Diet Tracking / Macro Apps
+
+* Lifesum
+  👉 [https://www.lifesum.com](https://www.lifesum.com)
+
+* YAZIO
+  👉 [https://www.yazio.com](https://www.yazio.com)
+
+* MyNetDiary
+  👉 [https://www.mynetdiary.com](https://www.mynetdiary.com)
+
+* Lose It!
+  👉 [https://www.loseit.com](https://www.loseit.com)
+
+* FatSecret
+  👉 [https://www.fatsecret.com](https://www.fatsecret.com)
+
+📌 These focus heavily on calorie tracking + macros ([Inven][2])
+
+---
+
+# 🍱 3. Meal Delivery + Healthy Food (Your BIG USP area)
+
+* Eat.fit
+  👉 [https://www.eatfit.in](https://www.eatfit.in)
+
+* FreshMenu
+  👉 [https://www.freshmenu.com](https://www.freshmenu.com)
+
+* Trifecta Nutrition
+  👉 [https://www.trifectanutrition.com](https://www.trifectanutrition.com)
+
+* Factor
+  👉 [https://www.factor75.com](https://www.factor75.com)
+
+📌 These handle logistics + meals (but NOT deep coaching like you)
+
+---
+
+# 🧑‍⚕️ 4. Expert Marketplace (Booking Nutritionists/Doctors)
+
+* Practo
+  👉 [https://www.practo.com](https://www.practo.com)
+
+* Urban Company
+  👉 [https://www.urbancompany.com](https://www.urbancompany.com)
+
+📌 These inspire your **booking + profile + reviews system**
+
+---
+
+# 🏢 5. Corporate Wellness Platforms (B2B Competitors)
+
+* Virgin Pulse
+  👉 [https://www.virginpulse.com](https://www.virginpulse.com)
+
+* Wellable
+  👉 [https://www.wellable.co](https://www.wellable.co)
+
+* MantraCare
+  👉 [https://www.mantracare.org](https://www.mantracare.org)
+
+📌 These match your **corporate dashboard + analytics features** ([MantraCare][3])
+
+---
+
+# ⚡ 6. Niche / Emerging Competitors
+
+* Fastic
+  👉 [https://www.fastic.com](https://www.fastic.com)
+
+* NutriScan
+  👉 [https://nutriscan.app](https://nutriscan.app)
+
+* Contono
+  👉 (search Contono fitness app)
+
+📌 These bring **AI + niche features (fasting, image recognition)** ([Wikipedia][4])
+
+---
+
+# 🧩 SUMMARY (IMPORTANT INSIGHT)
+
+👉 No single competitor has ALL your features combined.
+
+| Feature             | Who does it       |
+| ------------------- | ----------------- |
+| Nutrition coaching  | HealthifyMe, Noom |
+| Meal delivery       | Eat.fit, Trifecta |
+| Tracking dashboard  | MyFitnessPal      |
+| Marketplace booking | Practo            |
+| Corporate wellness  | Virgin Pulse      |
+
+🔥 **Your idea (NutriHive) = ALL-IN-ONE PLATFORM → Strong differentiation**
+
+---
+
+# 🚀 If you want next:
+
+I can:
+
+* Make **Top 5 REAL competitors (closest to NutriHive)**
+* Show **UI screenshots inspiration**
+* Or build **MVP feature priority list (what to build first)**
+
+Just tell 👍
+
+[1]: https://growjo.com/company/HealthifyMe?utm_source=chatgpt.com "HealthifyMe: Revenue, Competitors, Alternatives"
+[2]: https://www.inven.ai/company-lists/top-23-lifesum-alternatives?utm_source=chatgpt.com "Exploring the Top 23 Lifesum Alternatives"
+[3]: https://mantra.care/employee-wellness/ekincare-alternatives/?utm_source=chatgpt.com "Top 5 Alternatives & Competitors of eKincare in 2026"
+[4]: https://en.wikipedia.org/wiki/Fastic?utm_source=chatgpt.com "Fastic"
